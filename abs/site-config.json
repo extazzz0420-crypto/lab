@@ -1,0 +1,16 @@
+{
+  "_comment": "Состояние запуска сайта. Один файл вместо флагов в командной строке и констант в гейте: три правила (noindex, canonical, MAX) включаются здесь, а не в трёх разных местах.",
+  "base_url": "",
+  "index_allowed": false,
+  "max_enabled": false,
+  "max_ready": false,
+  "max_profile_url": "",
+  "max_bot_username": "",
+  "telegram_confirmed": true,
+  "telegram_bot": "abs_auto34_bot",
+  "phone_main": "79370854888",
+  "phone_text_max": 4,
+  "lead_mode": "transfer",
+  "api_base": "",
+  "max_placeholder": true
+}
